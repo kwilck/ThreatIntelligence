@@ -88,6 +88,7 @@ Currently, the following RSS feeds are integrated:
 - **SchneierFeed**
 - **CVEFeed**
 - **InfostealerFeed**
+- **DarkRadarFeed** (Dark Radar monthly threat reports)
 
 More sources can be added easily by creating new feed classes in the `aggregator` module.
 

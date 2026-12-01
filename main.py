@@ -28,6 +28,7 @@ from aggregator.microsoft_feed import MicrosoftFeed
 from aggregator.schneier_feed import SchneierFeed 
 from aggregator.cve_feed import CVEFeed
 from aggregator.infostealer_feed import InfostealerFeed
+from aggregator.darkradar_feed import DarkRadarFeed
 
 # File used to persist processed entry identifiers (e.g., URLs)
 POSTED_FILE = "posted_entries.json"
@@ -157,7 +158,8 @@ def aggregate_new_entries(posted_entries):
         MicrosoftFeed("https://msrc.microsoft.com/blog/feed/"),
         SchneierFeed("https://www.schneier.com/feed/atom/"),
         CVEFeed("https://cvefeed.io/rssfeed/latest.xml"),
-        InfostealerFeed("https://www.infostealers.com/learn-info-stealers/feed/")
+        InfostealerFeed("https://www.infostealers.com/learn-info-stealers/feed/"),
+        DarkRadarFeed("https://darkradar.com/feed/reports.xml")
         
     ]
 
