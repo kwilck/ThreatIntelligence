@@ -71,6 +71,9 @@ FEED_DISCORD_WEBHOOKS = {
     ],
     "InfostealerFeed": [
         "https://discord.com/api/webhooks/YOUR_RESEARCH_WEBHOOK_ID/YOUR_RESEARCH_WEBHOOK_TOKEN"  # global
+    ],
+    "DarkRadarFeed": [
+        "https://discord.com/api/webhooks/YOUR_RESEARCH_WEBHOOK_ID/YOUR_RESEARCH_WEBHOOK_TOKEN"  # Research
     ],    
     # Add additional feed-specific webhooks as needed.
 }
